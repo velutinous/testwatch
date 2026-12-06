@@ -1,0 +1,15 @@
+{
+  "name": "@velutinous/testwatch",
+  "version": "0.1.0",
+  "description": "Run a file's related test right after it changes — a Claude Code hook + CLI.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Luca",
+  "homepage": "https://github.com/velutinous/testwatch",
+  "repository": { "type": "git", "url": "https://github.com/velutinous/testwatch.git" },
+  "bin": { "testwatch": "scripts/testwatch.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["claude-code", "plugin", "hook", "testing", "tdd"],
+  "files": ["lib", "scripts", "hooks", "commands", ".claude-plugin"]
+}

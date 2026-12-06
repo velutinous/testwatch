@@ -1,0 +1,8 @@
+{
+  "name": "testwatch",
+  "description": "Runs a file's related test right after Claude edits it, and reports a failure back so Claude can fix it immediately. Supports node:test, Vitest, Jest, Mocha, and pytest.",
+  "version": "0.1.0",
+  "author": { "name": "Luca" },
+  "homepage": "https://github.com/velutinous/testwatch",
+  "keywords": ["testing", "tdd", "hooks", "vitest", "jest", "pytest", "developer-tools"]
+}
