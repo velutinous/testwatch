@@ -1,6 +1,6 @@
 {
   "name": "@velutinous/testwatch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Run a file's related test right after it changes — a Claude Code hook + CLI.",
   "type": "module",
   "license": "MIT",

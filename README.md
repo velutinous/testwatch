@@ -11,9 +11,11 @@ It runs **only the one related test**, and **only when one exists**, so it's fas
 ## Install
 
 ```
-/plugin marketplace add velutinous/testwatch
+/plugin marketplace add velutinous/claude-plugins
 /plugin install testwatch@velutinous
 ```
+
+The first line adds [one marketplace](https://github.com/velutinous/claude-plugins) that holds all of my Claude Code plugins; you only need it once.
 
 Active immediately in every session.
 
@@ -39,12 +41,19 @@ Optional `.testwatch.json` at the project root:
 }
 ```
 
-## The `/test` command and CLI
+## The `/testwatch:test` command and CLI
 
 ```
-/test src/math.js                 # run that file's related test now
-testwatch src/math.js             # same, from the shell
-testwatch --which src/math.js     # just print the test it would run
+/testwatch:test src/math.js       # run that file's related test now
+```
+
+A plugin's command carries the plugin's name as a prefix; typing `/test` finds it in the menu.
+
+From a shell, with nothing to install:
+
+```
+npx -y github:velutinous/testwatch src/math.js             # run that file's related test
+npx -y github:velutinous/testwatch --which src/math.js     # just print the test it would run
 ```
 
 ## What it is not
